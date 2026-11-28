@@ -40,7 +40,7 @@ def _defaults() -> dict:
     return {
         "mode": "live" if os.environ.get("DESK_MODE") == "live" else "paper",
         "snapshot_minutes": int(os.environ.get("DESK_SNAPSHOT_MINUTES", "15")),
-        # Raw market state for quantlake. Hourly matches funding; ~35 KB a sample.
+        # Raw market state for datalake. Hourly matches funding; ~35 KB a sample.
         "market_minutes": int(os.environ.get("DESK_MARKET_MINUTES", "60")),
     }
 

@@ -106,7 +106,7 @@ def journal(kind: str | None = None, last: int = 50):
 
 @app.get("/api/market")
 def market_days():
-    """Days of raw market state on this desk, for quantlake to pull."""
+    """Days of raw market state on this desk, for datalake to pull."""
     from hlbridge.data import market_record
     return market_record.days()
 

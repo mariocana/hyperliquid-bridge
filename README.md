@@ -21,7 +21,7 @@ tolti: restano in git fino al commit `74ae180`.
 | `hlbridge/execution/paper.py` | conto simulato ai prezzi veri, con i costi misurati (maker 1,5 bps, taker 4,5 + 7,3 bps) |
 | `hlbridge/risk/` | il motore di rischio (limiti in `config/limits.yaml`), lo stato (perdita del giorno, drawdown, halt) e il kill switch |
 | `hlbridge/data/hl_market.py` | prezzi, funding, book e stato del conto, in sola lettura |
-| `hlbridge/data/market_record.py` | ogni ora lo stato grezzo del mercato in `var/market/`, per quantlake: open interest e listini non si riscaricano |
+| `hlbridge/data/market_record.py` | ogni ora lo stato grezzo del mercato in `var/market/`, per datalake: open interest e listini non si riscaricano |
 | `hlbridge/journal/`, `hlbridge/pm/` | journal append-only e avvisi Telegram |
 | `hlbridge/ui/` | pagina di controllo: conto, posizioni, limiti, kill switch, chiusura di tutto |
 | `hlbridge/follow/` | **il bridge**: legge `mario_stato_<STRAT>.csv`, agisce solo sui cambi di posizione, apre con lo stop d'emergenza dal file, chiude il lato sbagliato prima di aprire, passa dal motore di rischio, guarda perdita del giorno e drawdown ogni minuto e al limite chiude i suoi perp |

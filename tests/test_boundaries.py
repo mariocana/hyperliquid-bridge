@@ -28,7 +28,7 @@ def test_risk_and_execution_never_import_llm_code():
 
 # The rest of the lab. The bridge is the only package that holds money, so it must run
 # with nothing else installed.
-LAB_PACKAGES = {"quantlake", "ricerca", "motore"}
+LAB_PACKAGES = {"datalake", "ricerca", "motore"}
 
 
 def test_the_desk_imports_nothing_from_the_lab():

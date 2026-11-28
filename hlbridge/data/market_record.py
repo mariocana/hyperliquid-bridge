@@ -11,7 +11,7 @@ One sample is `metaAndAssetCtxs` for the main dex and for every HIP-3 dex, about
 hold several members back to back, so each sample is written whole in a single
 write and a crash can at worst truncate the last one, which the reader skips.
 
-Raw on purpose. This is bronze for quantlake: cleaning happens there, and a
+Raw on purpose. This is bronze for datalake: cleaning happens there, and a
 field we did not know we needed today is still in the file tomorrow. The
 delisting date in particular only exists here — `isDelisted` flips one day and
 the API never says when.
