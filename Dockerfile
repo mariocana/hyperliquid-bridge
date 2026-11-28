@@ -2,7 +2,7 @@
 #
 # var/ holds the paper account, the risk state and the journal: mount a persistent
 # volume at /app/var or every deploy starts the desk from zero.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # node is optional: the preflight uses it to parse the dashboard script before serving
 RUN apt-get update && apt-get install -y --no-install-recommends nodejs \

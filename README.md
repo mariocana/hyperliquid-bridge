@@ -123,7 +123,7 @@ di esecuzione il follower ordinava al prezzo del mainnet; ora non ordina se non 
 ## Uso
 
 ```bash
-uv venv --python 3.12 .venv && uv pip install -p .venv/bin/python -e ".[dev]"
+uv venv --python 3.13 .venv && uv pip install -p .venv/bin/python -e ".[dev]"
 .venv/bin/python -m pytest -q
 .venv/bin/hlbridge status          # conto paper, prezzi veri
 .venv/bin/hlbridge ui              # pagina di controllo su 127.0.0.1:8765

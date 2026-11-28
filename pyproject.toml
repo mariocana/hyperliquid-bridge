@@ -2,7 +2,7 @@
 name = "hyperliquid-bridge"
 version = "0.1.0"
 description = "Execution, risk and journal on Hyperliquid: the connector a MultiCharts bridge will drive. No strategy lives here."
-requires-python = ">=3.12"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "pydantic>=2.7",
     "pyyaml>=6.0",
