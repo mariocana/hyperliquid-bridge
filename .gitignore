@@ -6,3 +6,6 @@ var/
 .pytest_cache/
 *.egg-info/
 .claude/
+
+# macOS
+.DS_Store
